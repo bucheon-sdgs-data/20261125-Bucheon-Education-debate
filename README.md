@@ -11,8 +11,8 @@
 
 | 무엇 | 파일 | 웹에서 열기 |
 |---|---|---|
-| 근거 보고서 (웹) | `index.html` | 사이트 첫 화면 |
-| 토론 기록 전체 (웹) | `records.html` | 사이트의 `records.html` |
+| 근거 보고서 (웹, 분석·제안) | `index.html` | 사이트 첫 화면 |
+| 토론 기록 원문 (웹, 테이블별) | `records.html` | 사이트의 `records.html` |
 | 근거 보고서 (PDF) | `report.pdf` | 사이트의 `report.pdf` |
 | 데이터 (엑셀 한 파일) | `data/2026_부천교육대토론회_회복적정의_공공데이터.xlsx` | |
 | 데이터 (CSV) | `data/` 폴더 | |
