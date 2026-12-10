@@ -1,7 +1,7 @@
 {
   "name": "bucheon-education-forum-2026-roundtable",
   "title": "2026 부천 교육 대토론회 라운드테이블 공공데이터",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "created": "2026-11-30",
   "licenses": [
     {
@@ -454,7 +454,7 @@
           {
             "name": "코드",
             "type": "string",
-            "description": "E01~E15"
+            "description": "E01~E17"
           },
           {
             "name": "영역",
@@ -520,6 +520,76 @@
             "name": "처리방식",
             "type": "string",
             "description": "삭제/대체/일반화"
+          }
+        ]
+      }
+    },
+    {
+      "name": "r10",
+      "path": "data/10_문제진단_학교폭력검거_경찰청.csv",
+      "format": "csv",
+      "encoding": "utf-8-sig",
+      "schema": {
+        "fields": [
+          {
+            "name": "연도",
+            "type": "integer",
+            "description": "검거 연도(전국)"
+          },
+          {
+            "name": "유형별_폭행·상해",
+            "type": "integer",
+            "description": "유형별 검거 인원"
+          },
+          {
+            "name": "유형별_금품갈취",
+            "type": "integer",
+            "description": "유형별 검거 인원"
+          },
+          {
+            "name": "유형별_성폭력",
+            "type": "integer",
+            "description": "유형별 검거 인원"
+          },
+          {
+            "name": "유형별_기타",
+            "type": "integer",
+            "description": "유형별 검거 인원"
+          },
+          {
+            "name": "유형별_합계",
+            "type": "integer",
+            "description": "유형별 4개 열의 합(작성자 계산)"
+          },
+          {
+            "name": "처분별_구속",
+            "type": "integer",
+            "description": "처분별 인원"
+          },
+          {
+            "name": "처분별_불구속",
+            "type": "integer",
+            "description": "처분별 인원"
+          },
+          {
+            "name": "처분별_소년부_송치",
+            "type": "integer",
+            "description": "처분별 인원"
+          },
+          {
+            "name": "처분별_기타",
+            "type": "integer",
+            "description": "처분별 인원"
+          },
+          {
+            "name": "처분별_합계",
+            "type": "integer",
+            "description": "처분별 4개 열의 합(작성자 계산)"
+          },
+          {
+            "name": "출처",
+            "type": "string",
+            "description": "경찰청 학교폭력 검거 현황(2025-12-31 기준)"
           }
         ]
       }
