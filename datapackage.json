@@ -1,7 +1,7 @@
 {
   "name": "bucheon-education-forum-2026-roundtable",
   "title": "2026 부천 교육 대토론회 라운드테이블 공공데이터",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "created": "2026-11-30",
   "licenses": [
     {
@@ -446,55 +446,50 @@
     },
     {
       "name": "r08",
-      "path": "data/08_주장_근거_매핑.csv",
+      "path": "data/08_부천현황_근거자료.csv",
       "format": "csv",
       "encoding": "utf-8-sig",
       "schema": {
         "fields": [
           {
-            "name": "주장코드",
+            "name": "코드",
             "type": "string",
-            "description": "C1~C6"
+            "description": "E01~E15"
           },
           {
-            "name": "주장",
+            "name": "영역",
             "type": "string",
-            "description": "정책 제안을 위한 논증 단계"
+            "description": "학교·학생 / 예산 / 갈등·회복 / 학교밖청소년 / 정책·제도"
           },
           {
-            "name": "근거_토론기록",
+            "name": "지표",
             "type": "string",
-            "description": "근거가 되는 원탁 번호"
+            "description": "현황 항목"
           },
           {
-            "name": "근거_공동약속",
+            "name": "수치_또는_내용",
             "type": "string",
-            "description": "관련 공동약속 번호"
+            "description": "출처에 적힌 값(원문 수치 그대로)"
           },
           {
-            "name": "근거_주제코드",
+            "name": "기준시점",
             "type": "string",
-            "description": "06 파일의 주제코드"
+            "description": "자료의 기준일 또는 발표일"
           },
           {
-            "name": "연계_SDG",
+            "name": "출처",
             "type": "string",
-            "description": "관련 SDG 세부목표"
+            "description": "자료명(발행기관)"
           },
           {
-            "name": "근거강도",
+            "name": "출처_위치",
             "type": "string",
-            "description": "작성자 판단: 강/중/약"
+            "description": "쪽 번호 또는 URL"
           },
           {
-            "name": "보강필요_근거",
+            "name": "토론기록과의_관계",
             "type": "string",
-            "description": "이 데이터로 입증되지 않아 외부 자료로 보강해야 할 내용"
-          },
-          {
-            "name": "보강자료_후보",
-            "type": "string",
-            "description": "보강에 쓸 수 있는 공개자료 후보(확인 전)"
+            "description": "원탁 기록 중 이 자료가 뒷받침하거나 보완하는 내용(작성자 정리)"
           }
         ]
       }
