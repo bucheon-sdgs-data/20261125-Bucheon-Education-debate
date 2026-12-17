@@ -7,7 +7,7 @@
 
 ## 바로 보기
 
-웹사이트: https://summer-0814.github.io/20261125-Bucheon-Education-debate/
+웹사이트: https://bucheon-sdgs-data.github.io/20261125-Bucheon-Education-debate/
 
 | 무엇 | 파일 | 웹에서 열기 |
 |---|---|---|
